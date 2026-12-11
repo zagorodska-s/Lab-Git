@@ -1,7 +1,7 @@
 {
     "Version": "1.2",
     "Data": {
-        "Source": "c:\\users\\user\\desktop\\khpi\\lab4\\lab4\\lab4.cpp",
+        "Source": "c:\\users\\user\\desktop\\lab-git\\lab4\\lab4\\lab4.cpp",
         "ProvidedModule": "",
         "Includes": [
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.52.37025\\include\\iostream",

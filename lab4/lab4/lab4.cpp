@@ -64,7 +64,7 @@ int main()
         else
         {
             // ЗМІНА: якщо файлу немає, вводимо з клавіатури, як раніше
-            cout << "File input.txt not found." << endl;
+            cout << "File input.txt not found!" << endl;
             cout << "Enter a, b, h, n: ";
             cin >> a >> b >> h >> n;
             checkValidInput(cin);

@@ -1,9 +1,9 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\khpi\\lab4\\",
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\Lab-Git\\lab4\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D8512B01-3F5F-473B-8757-0BCDC0F4103F}|lab4\\lab4.vcxproj|C:\\Users\\User\\Desktop\\khpi\\lab4\\lab4\\lab4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{D8512B01-3F5F-473B-8757-0BCDC0F4103F}|lab4\\lab4.vcxproj|C:\\Users\\User\\Desktop\\Lab-Git\\lab4\\lab4\\lab4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{D8512B01-3F5F-473B-8757-0BCDC0F4103F}|lab4\\lab4.vcxproj|solutionrelative:lab4\\lab4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
@@ -20,11 +20,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "lab4.cpp",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\khpi\\lab4\\lab4\\lab4.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Lab-Git\\lab4\\lab4\\lab4.cpp",
               "RelativeDocumentMoniker": "lab4\\lab4.cpp",
-              "ToolTip": "C:\\Users\\User\\Desktop\\khpi\\lab4\\lab4\\lab4.cpp",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Lab-Git\\lab4\\lab4\\lab4.cpp",
               "RelativeToolTip": "lab4\\lab4.cpp",
-              "ViewState": "AgIAACcAAAAAAAAAAAAAADoAAAAjAAAAAAAAAA==",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAEIAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-04T23:29:40.275Z",
               "EditorCaption": "",
